@@ -45,4 +45,4 @@ jobs:
             echo "Checking containers..."
             docker compose -f docker-compose.yaml ps
 
-            echo "Deployment completed!"
+            echo "Deployment complet yeppp!"
