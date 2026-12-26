@@ -40,9 +40,9 @@ jobs:
             git log -1 --oneline
 
             echo "Rebuilding Docker containers..."
-            docker compose -f .github/workflows/compose.yaml up -d --build --force-recreate
+            docker compose -f docker-compose.yaml up -d --build --force-recreate
 
             echo "Checking containers..."
-            docker compose -f .github/workflows/compose.yaml ps
+            docker compose -f docker-compose.yaml ps
 
             echo "Deployment completed!"
