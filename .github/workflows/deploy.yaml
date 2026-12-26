@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: checkout app
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
       - name: Configure SSH
         uses: appleboy/ssh-action@v1.0.3
         with:
