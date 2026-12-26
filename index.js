@@ -6,5 +6,5 @@ app.get("/",(req,res)=>{
     res.json("hello world this is aayush with ci/cd pipeline")
 });
 app.listen(3000,()=>{
-    console.log("server is running on port 3000")
+    console.log("server is running on port 3000 with github actions and docker and docker-compose")
 })
