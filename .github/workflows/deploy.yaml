@@ -25,7 +25,7 @@ jobs:
         with:
 
           host: ${{ secrets.HOST_NAME}}
-          username: root
+          username: ubuntu
           key: ${{ secrets.SSH_KEY}}
 
           script: |
