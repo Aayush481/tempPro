@@ -43,6 +43,6 @@ jobs:
             docker compose -f compose.yaml up -d --build --force-recreate
 
             echo "Checking containers..."
-            docker compose -f compose.yaml ps
+            docker compose -f .github/workflows/compose.yaml ps
 
             echo "Deployment completed!"
