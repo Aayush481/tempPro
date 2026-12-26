@@ -19,7 +19,7 @@ jobs:
         uses: appleboy/ssh-action@v1.0.3
         with:
           host: ${{ secrets.HOST_NAME }}
-          username: aayushrana
+          username: ubuntu
           key: ${{ secrets.SSH_KEY }}
           
 
